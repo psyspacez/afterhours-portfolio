@@ -40,6 +40,7 @@ export default function Home() {
         <p className="masthead label">Private<br />Members’ club<br />for founders</p>
         <nav className="nav-links" aria-label="Main navigation">
           {navigation.map(({ href, label }) => <a className="text-link" key={href} href={href}>{label}</a>)}
+          <Link className="text-link" href="/blog">Blog</Link>
         </nav>
       </header>
       <main id="main" tabIndex={-1}>
